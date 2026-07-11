@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jebilo Denisha J | Professional Portfolio</title>
+    <meta name="description" content="Portfolio of Jebilo Denisha J - IT Graduate & Frontend Developer. Winner of Smart India Hackathon 2025, TN Police Hackathon finalist.">
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for Premium Icons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Background Glowing Orbs -->
+    <div class="orb-container">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Sticky Navigation Header -->
+    <header class="header">
+        <a href="#home" class="logo">Jebilo<span>Denisha</span></a>
+        
+        <i class="bx bx-menu" id="menu-icon"></i>
+        
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="section hero" id="home">
+            <div class="hero-content">
+                <div class="hero-subtitle">Welcome to my space</div>
+                <h1>Hi, It's <span>Jebilo Denisha</span></h1>
+                <div class="hero-typewriter">
+                    I'm a&nbsp;<span id="typing-text"></span>
+                </div>
+                <p class="hero-description">
+                    Dedicated IT graduate with a passion for building robust software applications and crafting beautiful, responsive user interfaces. SIH 2025 Winner and Hackathon enthusiast.
+                </p>
+
+                <!-- Social Icons -->
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/jebilodenisha-j" target="_blank" rel="noopener noreferrer" class="social-icon linkedin">
+                        <i class="bx bxl-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/jebi19" target="_blank" rel="noopener noreferrer" class="social-icon github">
+                        <i class="bx bxl-github"></i>
+                    </a>
+
+                    <a href="mailto:juanlosha@gmail.com" class="social-icon gmail">
+                        <i class="bx bxl-gmail"></i>
+                    </a>
+                </div>
+
+                <div class="btn-group">
+                    <a href="#contact" class="btn btn-primary">Hire Me <i class="bx bx-paper-plane"></i></a>
+                    <button id="open-resume-modal" class="btn btn-secondary">View Interactive CV <i class="bx bx-file"></i></button>
+                </div>
+            </div>
+
+            <!-- Hero Image Frame -->
+            <div class="hero-image-container">
+                <div class="hero-image-glow"></div>
+                <div class="hero-image-border"></div>
+                <div class="hero-image">
+                    <img src="profile_pic.png" alt="Jebilo Denisha J" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="project-img-fallback" style="height: 100%; display: none; align-items: center; justify-content: center; font-size: 5rem; background: linear-gradient(135deg, rgba(139,92,246,0.3) 0%, rgba(6,182,212,0.3) 100%);">
+                        <i class="bx bx-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="section about" id="about">
+            <h2 class="section-title"><span>About</span></h2>
+            
+            <div class="about-grid fade-in">
+                <!-- Visual Left Area -->
+                <div class="about-graphics">
+                    <div class="about-photo-wrapper glass-card">
+                        <img src="profile_pic.png" alt="Jebilo Denisha J" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-img-fallback" style="height: 100%; display: none; align-items: center; justify-content: center; font-size: 6rem; background: linear-gradient(135deg, rgba(139,92,246,0.3) 0%, rgba(6,182,212,0.3) 100%);">
+                            <i class="bx bx-user"></i>
+                        </div>
+                        <div class="about-badge">
+                            <span class="num">9.01</span>
+                            <span class="label">B.Tech CGPA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text Right Area -->
+                <div class="about-text">
+                    <h3>Solving Problems, <span>Building Futures</span></h3>
+                    <p>
+                        As a motivated and enthusiastic Information Technology graduate (2022-2026), I thrive at the intersection of technology and innovation. I specialize in designing and engineering frontend applications while developing solid algorithms for backend systems.
+                    </p>
+                    <p>
+                        With a strong background in competitive programming and hackathons, I enjoy working under pressure to construct scalable, real-world solutions. I am looking to kickstart my career in a forward-thinking organization where I can learn from experts and contribute effectively.
+                    </p>
+
+                    <!-- Fast Facts Stats Grid -->
+                    <div class="about-stats">
+                       
+                        <div class="stat-item glass-card">
+                            <i class="bx bx-graduation"></i>
+                            <div>
+                                <h5>B.Tech IT</h5>
+                                <p>St.Joseph's College</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills" id="skills">
+            <h2 class="section-title"><span>Skills</span></h2>
+
+            <div class="skills-tab-container fade-in">
+                <button class="skills-tab-btn active" data-tab="tech">Technical Skills</button>
+                <button class="skills-tab-btn" data-tab="soft">Soft Skills</button>
+            </div>
+
+            <!-- Technical Skills Grid -->
+            <div class="skills-content active fade-in" id="tech-skills">
+                <div class="skills-grid">
+                    <div class="skill-node glass-card java">
+                        <i class="bx bxl-java"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="skill-node glass-card python">
+                        <i class="bx bxl-python"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="skill-node glass-card html">
+                        <i class="bx bxl-html5"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-node glass-card css">
+                        <i class="bx bxl-css3"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-node glass-card js">
+                        <i class="bx bxl-javascript"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-node glass-card mysql">
+                        <i class="bx bx-data"></i>
+                        <span>MySQL</span>
+                    </div>
+                    <div class="skill-node glass-card react">
+                        <i class="bx bxl-react"></i>
+                        <span>React.js</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soft Skills List -->
+            <div class="skills-content fade-in" id="soft-skills">
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-card glass-card">
+                        <i class="bx bx-chat"></i>
+                        <div>
+                            <h4>Communication</h4>
+                            <p>Articulating complex technical ideas clearly in collaborative team environments and presentations.</p>
+                        </div>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <i class="bx bx-group"></i>
+                        <div>
+                            <h4>Teamwork</h4>
+                            <p>Collaborating seamlessly within multidisciplinary units during intense hackathon challenges and academic projects.</p>
+                        </div>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <i class="bx bx-brain"></i>
+                        <div>
+                            <h4>Problem Solving</h4>
+                            <p>Approaching analytical roadblocks logically using optimal data structures and algorithmic designs.</p>
+                        </div>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <i class="bx bx-select-multiple"></i>
+                        <div>
+                            <h4>Decision Making</h4>
+                            <p>Evaluating potential software tradeoffs to commit to reliable architectures under tight timelines.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Timelines -->
+        <section class="section timeline-section" id="timeline">
+            <h2 class="section-title"><span>Timeline</span></h2>
+            
+            <div class="timeline-container fade-in">
+                <!-- Experience Timeline Column -->
+                <div class="timeline-column">
+                    <h3><i class="bx bx-briefcase-alt-2"></i> Professional Experience</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">July 2024</span>
+                            <div class="timeline-card glass-card">
+                                <h4>Web Development Intern</h4>
+                                <div class="timeline-subtitle">HDLC Technologies | Chennai, India</div>
+                                <ul>
+                                    <li><strong>Portfolio Website:</strong> Designed and developed a responsive client portfolio using HTML, CSS, and JS, implementing smooth navigation interfaces and ensuring high cross-browser compatibility.</li>
+                                    <li><strong>Application Form:</strong> Built user-friendly database application forms using HTML/CSS, integrated with a PHP backend system for structured data input and validation.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education Timeline Column -->
+                <div class="timeline-column">
+                    <h3><i class="bx bx-book-open"></i> Academic Path</h3>
+                    <div class="timeline">
+                        <div class="timeline-item edu">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2022 - 2026</span>
+                            <div class="timeline-card glass-card">
+                                <h4>B.Tech Information Technology</h4>
+                                <div class="timeline-subtitle">St.Joseph’s College Of Engineering, Chennai</div>
+                                <ul class="edu-list">
+                                    <li>Maintaining an excellent Academic standing with a cumulative CGPA of <strong>9.01</strong>.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item edu">
+                            <div class="timeline-dot"></div>
+                            <span class="timeline-date">2021 - 2022</span>
+                            <div class="timeline-card glass-card">
+                                <h4>12th Grade Matriculation</h4>
+                                <div class="timeline-subtitle">St.Mary’s Matriculation Higher Secondary School, Cuddalore</div>
+                                <ul class="edu-list">
+                                    <li>Graduated with a stellar score of <strong>93%</strong>.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid Section -->
+        <section class="section projects" id="projects">
+            <h2 class="section-title"><span>Projects</span></h2>
+
+            <!-- Projects Cards Grid -->
+            <div class="projects-grid">
+                <!-- Project 1: Data Wiping Tool -->
+                <div class="project-card-wrapper fade-in" data-tags="algo" style="transition-delay: 0.05s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-shield-quarter"></i></div>
+                            <span class="project-serial">01</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">Java</span>
+                                <span class="project-tag">Security</span>
+                                <span class="project-tag">SIH Winner</span>
+                            </div>
+                            <h4>Secure Data Wiping Tool</h4>
+                            <p>Developed a secure system wiping utility ensuring absolute data destruction using cryptographic file-overwriting standards.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="datawiping">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: AgroForecast -->
+                <div class="project-card-wrapper fade-in" data-tags="ml" style="transition-delay: 0.1s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-leaf"></i></div>
+                            <span class="project-serial">02</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">Machine Learning</span>
+                                <span class="project-tag">Python</span>
+                                <span class="project-tag">Tamil Nadu Markets</span>
+                            </div>
+                            <h4>AgroForecast Platform</h4>
+                            <p>AI-driven price predictor for agricultural commodities to help local farmers optimize harvest times and sell efficiently.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="agroforecast">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Infrageni -->
+                <div class="project-card-wrapper fade-in" data-tags="ml web" style="transition-delay: 0.15s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-message-detail"></i></div>
+                            <span class="project-serial">03</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">NLP</span>
+                                <span class="project-tag">React.js</span>
+                                <span class="project-tag">MySQL</span>
+                            </div>
+                            <h4>Infrageni Grievance Portal</h4>
+                            <p>Automated facility report system leveraging NLP to categorize issues and assign staff to resolve building problems.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="infrageni">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Tourist Planner -->
+                <div class="project-card-wrapper fade-in" data-tags="web algo" style="transition-delay: 0.2s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-map-alt"></i></div>
+                            <span class="project-serial">04</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">Dijkstra's Algo</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">Routing Map</span>
+                            </div>
+                            <h4>Tourist Route Planner</h4>
+                            <p>Interactive web planner finding optimized routes between major TN tourism destinations using Dijkstra calculations.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="tourist">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Weather App -->
+                <div class="project-card-wrapper fade-in" data-tags="web" style="transition-delay: 0.25s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-cloud-sun"></i></div>
+                            <span class="project-serial">05</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">API Integration</span>
+                                <span class="project-tag">JavaScript</span>
+                            </div>
+                            <h4>API Weather Station</h4>
+                            <p>Dashboard presenting meteorological reports globally using OpenWeather API with weather-reactive visual transitions.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="weather">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                                <a href="https://jebi-weather-app.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link-live" title="View Live Demo"><i class="bx bx-link-external"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6: Tic Tac Toe -->
+                <div class="project-card-wrapper fade-in" data-tags="web" style="transition-delay: 0.3s">
+                    <div class="project-card glass-card">
+                        <span class="project-accent-bar"></span>
+                        <div class="project-card-head">
+                            <div class="project-icon"><i class="bx bx-joystick"></i></div>
+                            <span class="project-serial">06</span>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-tags">
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">Game Design</span>
+                            </div>
+                            <h4>Tic-Tac-Toe</h4>
+                            <p>Modern grid game utilizing minimax calculation algorithms, custom neon styles, and score tallying trackers.</p>
+                            <div class="project-footer">
+                                <button class="project-details-btn" data-project="tictactoe">Read Case Study <i class="bx bx-right-arrow-alt"></i></button>
+                                <a href="https://jebi19-tic-tac-toe.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link-live" title="View Live Demo"><i class="bx bx-link-external"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Achievements "Hall of Fame" -->
+        <section class="section achievements" id="achievements">
+            <h2 class="section-title"><span>Achievements</span></h2>
+
+            <div class="achievements-grid fade-in">
+                <!-- Smart India Hackathon -->
+                <div class="achievement-card glass-card highlight">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-crown"></i>
+                    </div>
+                    <h4>SIH 2025 Winner</h4>
+                    <p>Secured <strong>First Place</strong> in Smart India Hackathon (SIH) 2025 for designing and developing a secure Data Wiping Tool.</p>
+                </div>
+
+                <!-- SIH Internal Hackathon -->
+                <div class="achievement-card glass-card highlight">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-award"></i>
+                    </div>
+                    <h4>SIH Internal Winner</h4>
+                    <p>Won the <strong>First Place</strong> in the Smart India Hackathon (SIH) Internal Hackathon conducted at our college.</p>
+                </div>
+
+                <!-- Hackomania -->
+                <div class="achievement-card glass-card">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-medal"></i>
+                    </div>
+                    <h4>Hackomania - Top 6</h4>
+                    <p>Participated in <strong>Hackomania Hackathon</strong> conducted at our college and secured a position among the <strong>Top 6 Finalists</strong>.</p>
+                </div>
+
+                <!-- TN Police Hackathon -->
+                <div class="achievement-card glass-card">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-shield"></i>
+                    </div>
+                    <h4>TN Police Hackathon Finalist</h4>
+                    <p>Reached the <strong>Top 8</strong> position among 50+ regional teams, showcasing technical innovation and problem-solving skills.</p>
+                </div>
+
+                <!-- Makeathon 2.0 -->
+                <div class="achievement-card glass-card highlight">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-trophy"></i>
+                    </div>
+                    <h4>Makeathon 2.0 Winner</h4>
+                    <p>Earned <strong>First Place</strong> for implementing a standout software solution solving critical real-world infrastructure problems.</p>
+                </div>
+
+                <!-- DBMS Elite Silver -->
+                <div class="achievement-card glass-card">
+                    <div class="achievement-icon-wrapper">
+                        <i class="bx bx-award"></i>
+                    </div>
+                    <h4>DBMS Elite + Silver</h4>
+                    <p>Awarded top certification for Database Management Systems from NPTEL with a 76% score, placing in the <strong>Top 5%</strong> nationally.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <h2 class="section-title"><span>Contact</span></h2>
+
+            <div class="contact-grid fade-in">
+                <!-- Left: Quick Cards -->
+                <div class="contact-info">
+                    <div class="contact-info-card glass-card">
+                        <div class="contact-info-icon"><i class="bx bx-phone"></i></div>
+                        <div class="contact-info-details">
+                            <h5>Call Me</h5>
+                            <p><a href="tel:+919597385677">+91 9597385677</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card glass-card">
+                        <div class="contact-info-icon"><i class="bx bx-envelope"></i></div>
+                        <div class="contact-info-details">
+                            <h5>Email</h5>
+                            <p><a href="mailto:juanlosha@gmail.com">juanlosha@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card glass-card">
+                        <div class="contact-info-icon"><i class="bx bx-map"></i></div>
+                        <div class="contact-info-details">
+                            <h5>Location</h5>
+                            <p>Cuddalore, Tamil Nadu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <form id="contact-form" class="contact-form glass-card" autocomplete="off">
+                    <div class="form-group">
+                        <input type="text" id="contact-name" placeholder=" " required>
+                        <label for="contact-name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contact-email" placeholder=" " required>
+                        <label for="contact-email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="contact-subject" placeholder=" " required>
+                        <label for="contact-subject">Subject</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contact-message" placeholder=" " required></textarea>
+                        <label for="contact-message">Message Details</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="bx bx-send"></i></button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="#home" class="footer-logo">Jebilo<span>Denisha</span></a>
+            <ul class="footer-nav">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Jebilo Denisha J. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#home">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Project Details Lightbox (Modal) -->
+    <div id="project-lightbox" class="lightbox">
+        <div class="lightbox-content glass-card">
+            <div class="lightbox-header">
+                <h3 class="lightbox-title">Project Title</h3>
+                <button class="lightbox-close"><i class="bx bx-x"></i></button>
+            </div>
+            <div class="lightbox-body">
+                <p class="lightbox-desc">Project Details...</p>
+                <div class="lightbox-meta">
+                    <div class="lightbox-meta-item">
+                        <h5>Technologies</h5>
+                        <p class="meta-tech">Stack...</p>
+                    </div>
+                    <div class="lightbox-meta-item">
+                        <h5>Role</h5>
+                        <p class="meta-role">Role...</p>
+                    </div>
+                    <div class="lightbox-meta-item">
+                        <h5>Development Timeline</h5>
+                        <p class="meta-timeline">Timeline...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Resume (Printable CV) Modal -->
+    <div id="resume-modal" class="resume-modal">
+        <div class="resume-modal-container glass-card">
+            <div class="resume-modal-header">
+                <h3>Interactive Resume Sheet</h3>
+                <button class="resume-modal-close" id="close-resume-modal"><i class="bx bx-x"></i></button>
+            </div>
+            
+            <div class="resume-modal-body" id="printable-resume-body">
+                <!-- Structure designed to look like a professional PDF CV -->
+                <div class="resume-sheet">
+                    <div class="resume-sheet-header">
+                        <h1>JEBILO DENISHA J</h1>
+                        <div class="resume-sheet-contact">
+                            <span>Phone: +91 9597385677</span>
+                            <span>Cuddalore, India</span>
+                            <span><a href="mailto:juanlosha@gmail.com">juanlosha@gmail.com</a></span>
+                            <span><a href="https://www.linkedin.com/in/jebilodenisha-j" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+                            <span><a href="https://github.com/jebi19" target="_blank" rel="noopener noreferrer">GitHub</a></span>
+                        </div>
+                    </div>
+
+                    <!-- Objective -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Objective</div>
+                        <p style="font-size: 0.88rem;">
+                            Dedicated IT graduate with a passion for technology and innovation. Looking to begin a professional career in a dynamic organization where I can apply my technical skills, learn from industry experts, and contribute to meaningful projects.
+                        </p>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Education</div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>B.Tech Information Technology</span>
+                                <span>2022 - 2026</span>
+                            </div>
+                            <div class="resume-sheet-item-sub">
+                                <span>St.Joseph’s College Of Engineering, Chennai</span>
+                                <span>CGPA: 9.01</span>
+                            </div>
+                        </div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>12th Grade Matriculation</span>
+                                <span>2021 - 2022</span>
+                            </div>
+                            <div class="resume-sheet-item-sub">
+                                <span>St.Mary’s Matriculation Higher Secondary School, Cuddalore</span>
+                                <span>Percentage: 93%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Skills</div>
+                        <table class="resume-sheet-skills-table">
+                            <tr>
+                                <td class="label-col">Technical Skills:</td>
+                                <td>Java, Python, HTML, CSS, JavaScript, MySQL, React.js</td>
+                            </tr>
+                            <tr>
+                                <td class="label-col">Soft Skills:</td>
+                                <td>Communication, Teamwork, Problem solving, Decision making</td>
+                            </tr>
+                        </table>
+                    </div>
+
+                    <!-- Experience -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Experience</div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>Web Development Intern</span>
+                                <span>July 2024</span>
+                            </div>
+                            <div class="resume-sheet-item-sub">
+                                <span>HDLC Technologies, Chennai</span>
+                                <span>Chennai, India</span>
+                            </div>
+                            <ul class="resume-sheet-list">
+                                <li><strong>Portfolio Website:</strong> Designed and developed a responsive portfolio website using HTML, CSS, and JavaScript, integrating interactive elements and ensuring cross-browser styling.</li>
+                                <li><strong>Application Form Development:</strong> Created database entry application layouts with HTML/CSS integrated with a PHP backend processor.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Projects -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Projects</div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>Tourist Planner (TN Route Optimization)</span>
+                            </div>
+                            <p style="font-size: 0.88rem; margin-bottom: 5px;">
+                                Developed a website using HTML, CSS, and JavaScript by implementing Dijkstra’s Algorithm for optimizing travel routes between major Tamil Nadu tourist destinations.
+                            </p>
+                        </div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>AgroForecast Price Prediction System</span>
+                            </div>
+                            <p style="font-size: 0.88rem; margin-bottom: 5px;">
+                                Built an AI-driven price prediction system for Tamil Nadu agricultural markets using machine learning techniques to analyze historical and seasonal commodity data to lower market risks.
+                            </p>
+                        </div>
+                        <div class="resume-sheet-item">
+                            <div class="resume-sheet-item-header">
+                                <span>Infrageni Student Grievance Portal</span>
+                            </div>
+                            <p style="font-size: 0.88rem;">
+                                Developed an NLP-driven Grievance Portal for college students to report building issues, automating risk assessment and task allocation to active maintenance staff.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="resume-sheet-section">
+                        <div class="resume-sheet-section-title">Certifications</div>
+                        <ul class="resume-sheet-list">
+                            <li>Design and Analysis of Algorithms - NPTEL</li>
+                            <li>HTML, CSS & JavaScript for Web Developers - Coursera</li>
+                            <li>Java Fundamentals - Oracle</li>
+                            <li>Introduction to Front-end Development - Coursera</li>
+                        </ul>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="resume-sheet-section" style="margin-bottom: 0;">
+                        <div class="resume-sheet-section-title">Achievements</div>
+                        <ul class="resume-sheet-list">
+                            <li>Winner – Smart India Hackathon (SIH) 2025 for designing and developing a secure Data Wiping Tool.</li>
+                            <li>Winner – Smart India Hackathon (SIH) Internal Hackathon conducted in our college.</li>
+                            <li>Secured a position in the Top 6 in Hackomania Hackathon conducted in our college.</li>
+                            <li>Secured Elite + Silver certification in Database Management System from NPTEL with a 76% score, placing in the top 5% of participants.</li>
+                            <li>Participated in Makeathon 2.0 and earned 1st Place for building a standout real-world engineering solution.</li>
+                            <li>Finalist of TN Police Hackathon, securing a Top 8 position among 50+ competing teams.</li>
+                        </ul>
+                    </div>      </div>
+                </div>
+            </div>
+
+            <div class="resume-modal-footer">
+                <button class="btn btn-secondary" id="print-resume-btn">Print Resume / Export PDF <i class="bx bx-printer"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
