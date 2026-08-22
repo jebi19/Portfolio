@@ -178,21 +178,21 @@ const projectDetailsData = {
         desc: "AgroForecast is an AI-driven agricultural commodity price forecasting platform focused on Tamil Nadu markets. By training Machine Learning models on historical pricing and seasonal weather factors, the system generates crop price projections. This empowers local farmers to identify optimal harvest/selling windows, cutting middleman dependencies and market uncertainty.",
         tech: "Machine Learning, Python, JavaScript, HTML, CSS",
         role: "ML & Frontend Developer",
-        timeline: "Oct 2024 - Nov 2024"
+        timeline: "Aug 2025"
     },
     infrageni: {
         title: "Infrageni NLP Grievance Portal",
         desc: "An automated student grievance system that utilizes Natural Language Processing (NLP) to categorize issues logged by students (e.g. electrical failures, plumbing problems). The portal processes text descriptions, estimates risk priority levels, and auto-assigns tasks to active maintenance personnel to maximize facility uptime.",
         tech: "NLP, Python, JavaScript, MySQL, React.js",
         role: "Fullstack Developer",
-        timeline: "Jan 2025 - Mar 2025"
+        timeline: "Apr 2025"
     },
     tourist: {
         title: "Tourist Planner (TN Destination Route)",
         desc: "An optimization website mapping tourist nodes in Tamil Nadu. It implements Dijkstra's Algorithm in frontend JavaScript to calculate the shortest path, travel times, and fuel-efficient routes between multi-city destinations. Designed with a clean dashboard offering interactive maps and custom travel stop schedules.",
         tech: "Dijkstra's Algorithm, JavaScript, HTML, CSS",
         role: "Lead UI Developer",
-        timeline: "Feb 2024 - Apr 2024"
+        timeline: "Nov 2024"
     },
     emotify: {
         title: "Music Recommendation App",
@@ -206,14 +206,14 @@ const projectDetailsData = {
         desc: "A polished, responsive grid game featuring micro-animations, customizable sound cues, score trackers, and an intelligent computer bot executing minimax calculations. Built completely in client-side HTML, CSS, and JS.",
         tech: "Game Logic, JavaScript, CSS Animations",
         role: "Frontend Developer",
-        timeline: "Dec 2023"
+        timeline: "Feb 2024"
     },
     datawiping: {
         title: "SIH 2025 Winner: Secure Data Wiping Tool",
         desc: "Awarded 1st Place at Smart India Hackathon (SIH) 2025. This application provides secure file shredding capabilities by executing multi-pass overwrite protocols (like DoD 5220.22-M) ensuring total data elimination from storage medium without hardware recovery risks.",
         tech: "Algorithms, Java, Python, Security Protocols",
         role: "Backend & System Design",
-        timeline: "Dec 2024 - Jan 2025"
+        timeline: "Dec 2025"
     }
 };
 
