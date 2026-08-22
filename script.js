@@ -194,12 +194,12 @@ const projectDetailsData = {
         role: "Lead UI Developer",
         timeline: "Feb 2024 - Apr 2024"
     },
-    weather: {
-        title: "Interactive Weather App",
-        desc: "A responsive, API-driven weather station dashboard. It fetches real-time meteorological metrics, humidity levels, wind speed, and UV indexes for global locations using OpenWeatherMap API. Employs dynamic backdrop visual transitions depending on the current weather condition.",
-        tech: "Web API, JavaScript, HTML, CSS",
-        role: "Frontend Developer",
-        timeline: "Jul 2023"
+    emotify: {
+        title: "Music Recommendation App",
+        desc: "AI-powered music recommendation application that identifies emotions from text and facial expressions and generates mood-based playlist.",
+        tech: "Python, OpenCV, Hugging Face Transformers, PyTorch, Pandas, NumPy, and Scikit-Learn",
+        role: "Data Science Intern",
+        timeline: "Sept 2025"
     },
     tictactoe: {
         title: "Futuristic Tic-Tac-Toe",
